@@ -1,0 +1,8 @@
+# Ignore large data and output folders
+data/
+outputs/
+
+# Ignore Python cache and notebook checkpoints
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
